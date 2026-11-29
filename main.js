@@ -870,7 +870,7 @@ function addStartTimeSprinkle() {
         const scheduleAddStartTime = schedule.scheduleJob('sprinkleAddStartTime', `${ addStartTimeSplit[1] } ${ addStartTimeSplit[0] } * * *`, function() {
             // if (autoOnOff == false) => keine auto Start
             if (!autoOnOffStr) {
-                sendMessageText.sendMessage(`info`, `Irrigation not possible!\n (autoOnOff == false)`);
+                adapter.log.info(`Sprinkle Add Startzeit: autoOnOff === Aus ( ${autoOnOffStr} )`);
                 schedule.cancelJob('sprinkleAddStartTime');
                 return;
             }
@@ -974,7 +974,7 @@ function startTimeSprinkle() {
 
     // if (autoOnOff == false) => keine auto Start
     if (!autoOnOffStr) {
-        adapter.log.info(`Sprinkle: autoOnOff === Aus ( ${autoOnOffStr} )`);
+        adapter.log.info(`Sprinkle 1.Startzeit: autoOnOff === Aus ( ${autoOnOffStr} )`);
         adapter.setState('info.nextAutoStart', {
             val: 'autoOnOff = off(0)',
             ack: true
@@ -1289,6 +1289,7 @@ function secondStartTimeSprinkle() {
 
     //  if (autoOnOff == false) => keine auto Start
     if (!autoOnOffStr) {
+        adapter.log.info(`Sprinkle 2.Startzeit: autoOnOff === Aus ( ${autoOnOffStr} )`);
         adapter.setState('info.nextAutoSecondStart', {
             val: 'autoOnOff = off(0)',
             ack: true
