@@ -32,6 +32,7 @@ jobs:
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
           install-command: 'npm install'    # Uncomment this line
           lint: true
+          build: true
 
   # Runs adapter tests on all supported node versions and OSes
   adapter-tests:
@@ -51,6 +52,7 @@ jobs:
           os: ${{ matrix.os }}
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
           install-command: 'npm install'    # Uncomment this line
+          build: true
 
   # Deploys the final package to NPM
   deploy:
@@ -75,6 +77,7 @@ jobs:
           node-version: '24.x'
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
           install-command: 'npm install'    # Uncomment this line
+          build: true
           # npm-token: ${{ secrets.NPM_TOKEN }}  # Commented out for migration to Trusted Publishing
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
