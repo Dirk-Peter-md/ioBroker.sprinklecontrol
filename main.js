@@ -389,28 +389,54 @@ function startAdapter(options) {
         // * Über das Nachrichtenfeld wurde eine Nachricht an diese Instanz gesendet. Wird von E-Mail, Pushover, Text2Speech usw. verwendet.
         // * Für die Verwendung dieser Methode muss die Eigenschaft „common.messagebox“ in io-package.json auf true gesetzt sein
         //  */
-        message: (obj) => {
+        message: async function (obj) {
             if (obj) {
                 switch (obj.command) {
-                    case 'getTelegramUser':
-                        adapter.getForeignState(`${adapter.config.telegramInstance}.communicate.users`, (err, state) => {
-                            // @ts-ignore
-                            err && adapter.log.error(err);
-                            if (state && state.val) {
+                    case 'getTelegramUser': {
+                        if (obj.callback) {
+                            const result = [
+                                { label: 'All Receiver', value: 'allTelegramUsers' },
+                            ];
+
+                            // Prüfen, ob eine Instanz aus der Oberfläche übergeben wurde oder in der Config steht
+                            let telegramInstance = (obj.message && obj.message.telegramInstance) || adapter.config.telegramInstance;
+
+                            if (telegramInstance) {
+                                // Sicherheitshalber "system.adapter." entfernen, falls es mitgeliefert wird
+                                telegramInstance = telegramInstance.replace(/^system\.adapter\./, '');
+
                                 try {
-                                    adapter.log.debug(`getTelegramUser:${state.val}`);
-                                    // @ts-ignore
-                                    adapter.sendTo(obj.from, obj.command, JSON.parse(state.val), obj.callback);
+                                    const state = await adapter.getForeignStateAsync(`${telegramInstance}.communicate.users`);
+                                    if (state && state.val) {
+                                        const users = typeof state.val === 'string' ? JSON.parse(state.val) : state.val;
+                                        for (const key of Object.keys(users)) {
+                                            const user = users[key];
+                                            const names = [];
+                                            if (user.userName) names.push(user.userName);
+                                            if (user.firstName) names.push(user.firstName);
+
+                                            const userName = user.userName || user.firstName;
+                                            if (userName) {
+                                                result.push({
+                                                    label: names.join(' / '),
+                                                    value: userName,
+                                                });
+                                            }
+                                        }
+                                    }
                                 } catch (err) {
-                                    err && adapter.log.error(err);
-                                    adapter.log.error('Cannot parse stored user IDs from Telegram!');
+                                    adapter.log.warn(`Telegram-Benutzer konnten nicht gelesen werden: ${err.message}`);
                                 }
                             }
-                        });
+
+                            adapter.sendTo(obj.from, obj.command, result, obj.callback);
+                        }
                         break;
+                    }
                 }
             }
         }
+
     }));
 }
 

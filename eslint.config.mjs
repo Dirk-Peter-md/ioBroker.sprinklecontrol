@@ -8,18 +8,18 @@ export default [
     {
         // specify files to exclude from linting here
         ignores: [
-            '.dev-server/',
+            '**/.dev-server/',
             '.vscode/',
             '*.test.js',
             'test/**/*.js',
             '*.config.mjs',
-            'build',
+            '**/build/',
+            '**/node_modules/',
+            'admin/custom/',
             'admin/**/*.js',
-            'admin/build',
-            'admin/words.js',
             'admin/admin.d.ts',
-            '**/adapter-config.d.ts'
-        ]
+            '**/adapter-config.d.ts',
+        ],
     },
 
     {

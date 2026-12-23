@@ -1,0 +1,45 @@
+{
+    "name": "iobroker-admin-component-sprinklecontrol",
+    "private": true,
+    "version": "1.1.0",
+    "type": "module",
+    "scripts": {
+        "start": "vite --port 4173",
+        "build": "tsc && vite build",
+        "postbuild": "rm -rf ../admin/custom/* && cp -r build/* ../admin/custom/",
+        "preview": "vite preview",
+        "lint": "eslint eslint.config.js"
+    },
+    "dependencies": {
+        "@emotion/react": "^11.14.0",
+        "@emotion/styled": "^11.14.1",
+        "@iobroker/gui-components": "^10.5.1",
+        "@iobroker/json-config": "^10.1.27",
+        "@mui/icons-material": "^9.6.0",
+        "@mui/material": "^9.6.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
+    },
+    "devDependencies": {
+        "@module-federation/runtime": "^2.9.7",
+        "@module-federation/vite": "^1.26.2",
+        "@types/react": "^19.3.4",
+        "@types/react-dom": "^19.3.0",
+        "@vitejs/plugin-react": "^6.3.1",
+        "typescript": "^5.9.3",
+        "vite": "^8.4.5",
+        "vite-plugin-commonjs": "^0.10.4"
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    }
+}

@@ -1,0 +1,38 @@
+{
+    i18n: true,
+    type: 'tabs',
+    iconPosition: 'top',
+    items: {
+        tabSettings: {
+            type: 'panel',
+            icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iY3VycmVudENvbG9yIj48cGF0aCBkPSJNMTIgMmMtNS4zMyA0LjU1LTggOC40OC04IDExLjggMCA0Ljk4IDMuOCA4LjIgOCA4LjJzOC0zLjIyIDgtOC4yYzAtMy4zMi0yLjY3LTcuMjUtOC0xMS44em0wIDE4Yy0zLjM1IDAtNi0yLjU3LTYtNi4yIDAtMi4zNCAxLjk1LTUuNDQgNi05LjE0IDQuMDUgMy43IDYgNi43OSA2IDkuMTQgMCAzLjYzLTIuNjUgNi4yLTYgNi4yeiIvPjwvc3ZnPg==',
+            label: 'main settings',
+            items: {
+                _header: {
+                    type: 'custom',
+                    url: 'custom/customComponents.js',
+                    name: 'ConfigCustomSprinklecontrolSet/Components/Header',
+                    xs: 12,
+                },
+                events: {
+                    type: 'custom',
+                    url: 'custom/customComponents.js',
+                    name: 'ConfigCustomSprinklecontrolSet/Components/SprinkleConfig',
+                    xs: 12,
+                },
+            },
+        },
+        tabPump: {
+            type: 'panel',
+            '#include': 'jsonConfig/pump.jsonConfig.json5',
+        },
+        tabTime: {
+            type: 'panel',
+            '#include': 'jsonConfig/time.jsonConfig.json5',
+        },
+        tabExtra: {
+            type: 'panel',
+            '#include': 'jsonConfig/extra.jsonConfig.json5',
+        },
+    },
+}

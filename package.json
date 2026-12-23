@@ -29,7 +29,7 @@
     "node": ">= 22"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "node-schedule": "^2.1.2",
     "suncalc": "^2.1.4"
   },
@@ -38,16 +38,18 @@
     "@alcalzone/release-script-plugin-iobroker": "^5.2.0",
     "@alcalzone/release-script-plugin-license": "^5.2.2",
     "@alcalzone/release-script-plugin-manual-review": "^5.2.0",
-    "@iobroker/adapter-dev": "^1.5.0",
+    "@iobroker/adapter-dev": "^2.0.0",
+    "@iobroker/build-tools": "^4.0.0",
     "@iobroker/eslint-config": "^2.3.4",
-    "@iobroker/testing": "^6.3.4",
+    "@iobroker/testing": "^6.3.6",
     "@tsconfig/node22": "^22.0.8",
     "@types/node": "^22.20.7"
   },
   "main": "main.js",
   "files": [
-    "admin{,/!(src)/**}/!(tsconfig|tsconfig.*|.eslintrc).json",
-    "admin{,/!(src)/**}/*.{html,css,png,svg,jpg,js}",
+    "admin{,/!(src)/**}/!(tsconfig|tsconfig.*|.eslintrc).{json,json5}",
+    "admin{,/!(src)/**}/*.{html,css,png,svg,jpg,js,mjs}",
+    "admin/custom/",
     "!eslint.config.mjs",
     "!.dev-server",
     "!.git",
@@ -73,7 +75,10 @@
     "translate": "translate-adapter",
     "dev-server-run": "dev-server run sprinklecontrol",
     "dev-server-watch": "dev-server watch sprinklecontrol",
-    "lint": "eslint -c eslint.config.mjs ."
+    "lint": "eslint -c eslint.config.mjs .",
+    "build:admin": "node tasks.js",
+    "build": "npm run build:admin",
+    "dev- server-upload": "node .dev-server/sprinklecontrol/node_modules/iobroker.js-controller/iobroker.js upload sprinklecontrol"
   },
   "bugs": {
     "url": "https://github.com/Dirk-Peter-md/ioBroker.sprinklecontrol/issues"

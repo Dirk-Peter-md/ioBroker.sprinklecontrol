@@ -163,13 +163,13 @@
       }
     ],
     "adminUI": {
-      "config": "materialize"
+      "config": "json"
     }
   },
   "native": {
     "triggerControlVoltage": "",
     "maximumParallelValves": "5",
-    "switchingDistance": "0.5",
+    "switchingDistance": "500",
     "pressureRelief": false,
     "pumpSelection": "noPump",
     "triggerMainPump": "",
@@ -704,6 +704,27 @@
         "read": true,
         "write": false,
         "def": "-"
+      },
+      "native": {}
+    },
+        {
+      "_id": "sprinkle",
+      "type": "channel",
+      "common": {
+        "name": "Irrigation zones",
+        "desc": {
+          "en": "Irrigation zones",
+          "de": "Bewässerungszonen",
+          "ru": "Зоны ирригации",
+          "pt": "Zonas de irrigação",
+          "nl": "Irrigatiezones",
+          "fr": "Zones d'irrigation",
+          "it": "Zone di irrigazione",
+          "es": "Zonas de riego",
+          "pl": "Strefy nawadniania",
+          "uk": "Зони поливу",
+          "zh-cn": "灌溉区"
+        }
       },
       "native": {}
     }
