@@ -130,7 +130,7 @@ export default class SprinkleConfig extends ConfigGeneric<ConfigGenericProps, Sp
         this.setSprinklers(sprinklers);
     }
 
-    renderEditDialog(): React.JSX.Element | null {
+    renderEditDialog(): React.ReactNode {
         const index = this.state.editIndex;
         const sprinklers = this.getSprinklers();
         if (index === null || !sprinklers[index]) {
@@ -162,7 +162,7 @@ export default class SprinkleConfig extends ConfigGeneric<ConfigGenericProps, Sp
         );
     }
 
-    renderSelectIdDialog(): React.JSX.Element | null {
+    renderSelectIdDialog(): React.ReactNode {
         const index = this.state.selectIdIndex;
         if (index === null) {
             return null;
@@ -189,7 +189,7 @@ export default class SprinkleConfig extends ConfigGeneric<ConfigGenericProps, Sp
         );
     }
 
-    renderDeleteDialog(): React.JSX.Element | null {
+    renderDeleteDialog(): React.ReactNode {
         const index = this.state.deleteIndex;
         const sprinkler = index === null ? null : this.getSprinklers()[index];
         if (index === null || !sprinkler) {
