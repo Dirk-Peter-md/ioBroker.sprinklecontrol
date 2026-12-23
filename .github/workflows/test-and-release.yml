@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: '24.x'
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
-          install-command: 'npm install'    # Uncomment this line
+          install-command: 'npm i && cd ../src-admin && npm i -f'
           lint: true
           # build: true
 
@@ -51,7 +51,7 @@ jobs:
           node-version: ${{ matrix.node-version }}
           os: ${{ matrix.os }}
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
-          install-command: 'npm install'    # Uncomment this line
+          install-command: 'npm i && cd ../src-admin && npm i -f'
           build: true
 
   # Deploys the final package to NPM
@@ -76,7 +76,7 @@ jobs:
         with:
           node-version: '24.x'
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
-          install-command: 'npm install'    # Uncomment this line
+          install-command: 'npm i && cd ../src-admin && npm i -f'
           build: true
           # npm-token: ${{ secrets.NPM_TOKEN }}  # Commented out for migration to Trusted Publishing
           github-token: ${{ secrets.GITHUB_TOKEN }}
