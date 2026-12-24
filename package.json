@@ -67,7 +67,7 @@
   ],
   "scripts": {
     "test:package": "mocha test/package --exit",
-    "test :integration": "mocha test/integration --exit",
+    "test:integration": "mocha test/integration --exit",
     "release": "release-script",
     "release-patch": "release-script patch --yes",
     "release-minor": "release-script minor --yes",
@@ -78,7 +78,7 @@
     "lint": "eslint -c eslint.config.mjs .",
     "build:admin": "node tasks.js",
     "build": "npm run build:admin",
-    "dev- server-upload": "node .dev-server/sprinklecontrol/node_modules/iobroker.js-controller/iobroker.js upload sprinklecontrol"
+    "dev-server-upload": "node .dev-server/sprinklecontrol/node_modules/iobroker.js-controller/iobroker.js upload sprinklecontrol"
   },
   "bugs": {
     "url": "https://github.com/Dirk-Peter-md/ioBroker.sprinklecontrol/issues"
