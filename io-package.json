@@ -187,7 +187,7 @@
     "secondStartTime": "8:00",
     "selectAddStartTime": "noAddStartTime",
     "triggerAddStartTimeETpCur": "3.5",
-    "triggerAddStartTimeETpToday": "30",
+    "triggerAddStartTimeTempMax": "30",
     "addWateringStartTime": "18:00",
     "enableTimeBasedRestriction": false,
     "startOfInterruption": "10:00",
@@ -707,7 +707,7 @@
       },
       "native": {}
     },
-        {
+    {
       "_id": "sprinkle",
       "type": "channel",
       "common": {

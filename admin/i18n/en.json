@@ -175,5 +175,8 @@
     "public holidays Instance": "public holidays Instance",
     "rain counter sensor": "Precipitation counter in mm",
     "start with a fixed start time": "start with a fixed start time",
-    "weather forecast service": "weather forecast service"
+    "weather forecast service": "weather forecast service",
+    "Must be greater than or equal to minimum fill level": "Must be greater than or equal to minimum fill level",
+    "Activation of additional watering under objects: sprinklecontrol. ... .control.addStartTimeSwitch": "Activation of additional watering under objects: sprinklecontrol. ... .control.addStartTimeSwitch",
+    "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank.": "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank."
 }

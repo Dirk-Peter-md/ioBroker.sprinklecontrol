@@ -67,7 +67,7 @@
   ],
   "scripts": {
     "test:package": "mocha test/package --exit",
-    "test:integration": "mocha test/integration --exit",
+    "test :integration": "mocha test/integration --exit",
     "release": "release-script",
     "release-patch": "release-script patch --yes",
     "release-minor": "release-script minor --yes",
