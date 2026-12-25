@@ -178,5 +178,14 @@
     "weather forecast service": "weather forecast service",
     "Must be greater than or equal to minimum fill level": "Must be greater than or equal to minimum fill level",
     "Activation of additional watering under objects: sprinklecontrol. ... .control.addStartTimeSwitch": "Activation of additional watering under objects: sprinklecontrol. ... .control.addStartTimeSwitch",
-    "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank.": "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank."
+    "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank.": "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank.",
+    "%s sprinklers configured, %s active": "%s sprinklers configured, %s active",
+    "Add sprinkler": "Add sprinkler",
+    "Nr": "Nr.",
+    "Select object ID": "Select object ID",
+    "Edit sprinkler settings": "Edit sprinkler settings",
+    "Copy sprinkler": "Copy sprinkler",
+    "Move up": "Move up",
+    "Move down": "Move down",
+    "No sprinklers configured yet. Click on \"Add sprinkler\".": "No sprinklers configured yet. Click on \"Add sprinkler\"."
 }

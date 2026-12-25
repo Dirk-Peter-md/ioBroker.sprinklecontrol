@@ -1,6 +1,6 @@
 {
     type: 'panel',
-    icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iY3VycmVudENvbG9yIj48cGF0aCBkPSJNMyAxN3YyaDZ2LTJIM3pNMCA1djJoMTBWNUgwem0xMCAxNnYtMmgxMXYtMkgxMHYtMmgtMnY2aDJ6TTcgOXYYSDN2Mmg0djJoMlY3SDd2MnptMTQgNHYtMkgxMXYyaDEwem0tNi00aDJWN2g0VjVoLTRWM2gtMnY2eiIvPjwvc3ZnPg==',
+    icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iY3VycmVudENvbG9yIj48cGF0aCBkPSJNMyAxN3YyaDZ2LTJIM3pNMCA1djJoMTBWNUgwem0xMCAxNnYtMmgxMXYtMkgxMHYtMmgtMnY2aDJ6TTcgOXYySDN2Mmg0djJoMlY3SDd2MnptMTQgNHYtMkgxMXYyaDEwem0tNi00aDJWN2g0VjVoLTRWM2gtMnY2eiIvPjwvc3ZnPg==',
     label: 'Extra Settings',
     items: {
         _headerExtra: {
