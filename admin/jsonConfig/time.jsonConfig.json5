@@ -135,61 +135,7 @@
                 },
             }
         },
-
-        // Startzeit der Wochenendbewässerung
-        _headerWeekend: {
-            type: 'panel',
-            label: 'Weekend Watering Start Time',
-            collapsable: true,
-            color: 'primary',
-            xs: 12,
-            sm: 12,
-            md: 12,
-            lg: 12,
-            xl: 12,
-            items: {
-                weekEndLiving: {
-                    type: 'timePicker',
-                    label: 'Start time at the weekend',
-                    format: 'HH:mm',
-                    returnFormat: 'HH:mm',
-                    views: ['hours', 'minutes'],
-                    timeSteps: {
-                        hours: 1,
-                        minutes: 1,
-                    },
-                    xs: 12,
-                    sm: 6,
-                    md: 3,
-                    lg: 2,
-                },
-            }
-        },
-
-        // Feiertagsadapterinstanz
-        _headerHoliday: {
-            type: 'panel',
-            label: 'Holiday Adapter Instance',
-            collapsable: true,
-            color: 'primary',
-            xs: 12,
-            sm: 12,
-            md: 12,
-            lg: 12,
-            xl: 12,
-            items: {
-                publicHolInstance: {
-                    type: 'instance',
-                    adapter: 'feiertage',
-                    label: 'public holidays Instance',
-                    xs: 12,
-                    sm: 6,
-                    md: 4,
-                    lg: 3,
-                },
-            }
-        },
-
+        
         // Zusätzliche Startzeit
         _headerAddStart: {
             type: 'panel',
@@ -265,6 +211,60 @@
                     text: 'Activation of additional watering under objects: sprinklecontrol. ... .control.addStartTimeSwitch',
                     hidden: "data.selectAddStartTime !== 'withExternalSignal'",
                     xs: 12,
+                },
+            }
+        },
+
+        // Startzeit der Wochenendbewässerung
+        _headerWeekend: {
+            type: 'panel',
+            label: 'Weekend Watering Start Time',
+            collapsable: true,
+            color: 'primary',
+            xs: 12,
+            sm: 12,
+            md: 12,
+            lg: 12,
+            xl: 12,
+            items: {
+                weekEndLiving: {
+                    type: 'timePicker',
+                    label: 'Start time at the weekend',
+                    format: 'HH:mm',
+                    returnFormat: 'HH:mm',
+                    views: ['hours', 'minutes'],
+                    timeSteps: {
+                        hours: 1,
+                        minutes: 1,
+                    },
+                    xs: 12,
+                    sm: 6,
+                    md: 3,
+                    lg: 2,
+                },
+            }
+        },
+
+        // Feiertagsadapterinstanz
+        _headerHoliday: {
+            type: 'panel',
+            label: 'Holiday Adapter Instance',
+            collapsable: true,
+            color: 'primary',
+            xs: 12,
+            sm: 12,
+            md: 12,
+            lg: 12,
+            xl: 12,
+            items: {
+                publicHolInstance: {
+                    type: 'instance',
+                    adapter: 'feiertage',
+                    label: 'public holidays Instance',
+                    xs: 12,
+                    sm: 6,
+                    md: 4,
+                    lg: 3,
                 },
             }
         },
