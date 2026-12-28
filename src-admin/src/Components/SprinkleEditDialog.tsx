@@ -17,6 +17,7 @@ import {
     MenuItem,
     Paper,
     Select,
+    type SxProps,
     Tab,
     Tabs,
     TextField,
@@ -56,13 +57,17 @@ const WEEKDAYS: { key: keyof SprinkleEntry; label: string }[] = [
     { key: 'sat', label: 'Saturday' },
 ];
 
-const CARD_SX = {
+const CARD_SX = (isDark: boolean): SxProps => ({
     p: 1.5, // vorher 2.5 (spart oben/unten je 8px pro Karte)
     borderRadius: 2,
     display: 'flex',
     flexDirection: 'column',
     gap: 1.5, // vorher 2.5 (spart 8px zwischen jeder Zeile in der Karte)
-};
+    ...(isDark && {
+        backgroundColor: '#1a1a1a', // Entspricht der dunkleren Tabellenzeile
+        backgroundImage: 'none',
+    }),
+});
 
 const SECTION_TITLE_SX = {
     fontWeight: 'bold',
@@ -78,6 +83,8 @@ export default function SprinkleEditDialog(props: SprinkleEditDialogProps): Reac
     const [tab, setTab] = useState(0);
     const [form, setForm] = useState<SprinkleEntry>(() => ({ ...props.sprinkler }));
     const [selectSmOpen, setSelectSmOpen] = useState(false);
+
+    const isDark = props.themeType === 'dark';
 
     const update = <K extends keyof SprinkleEntry>(key: K, value: SprinkleEntry[K]): void => {
         setForm(prev => ({ ...prev, [key]: value }));
@@ -108,6 +115,10 @@ export default function SprinkleEditDialog(props: SprinkleEditDialogProps): Reac
                         maxHeight: '98vh', //'95vh',
                         // Optional, falls "lg" (1200px) zu breit und "md" (900px) zu schmal ist:
                         // maxWidth: 1050,
+                        ...(isDark && {
+                            backgroundColor: '#232323', // Entspricht der helleren Tabellenzeile im Hintergrund
+                            backgroundImage: 'none', // Deaktiviert die helle MUI-Elevation-Aufhellung
+                        }),
                     },
                 },
             }}
@@ -172,7 +183,7 @@ export default function SprinkleEditDialog(props: SprinkleEditDialogProps): Reac
                         {/* Rahmen 1: Bewässerungseinstellungen */}
                         <Paper
                             variant="outlined"
-                            sx={CARD_SX}
+                            sx={CARD_SX(isDark)}
                         >
                             <Typography
                                 variant="subtitle1"
@@ -339,7 +350,7 @@ export default function SprinkleEditDialog(props: SprinkleEditDialogProps): Reac
                         {/* Rahmen 2: Einschaltpunkt & alle restlichen Einstellungen */}
                         <Paper
                             variant="outlined"
-                            sx={CARD_SX}
+                            sx={CARD_SX(isDark)}
                         >
                             <Typography
                                 variant="subtitle1"
@@ -626,7 +637,7 @@ export default function SprinkleEditDialog(props: SprinkleEditDialogProps): Reac
                     <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2.5 }}>
                         <Paper
                             variant="outlined"
-                            sx={CARD_SX}
+                            sx={CARD_SX(isDark)}
                         >
                             <Typography
                                 variant="subtitle1"
