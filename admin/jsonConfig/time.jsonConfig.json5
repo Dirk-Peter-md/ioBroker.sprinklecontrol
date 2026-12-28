@@ -7,6 +7,7 @@
             type: 'custom',
             url: 'custom/customComponents.js',
             name: 'ConfigCustomSprinklecontrolSet/Components/Header',
+            guiApi: 2,
             xs: 12,
         },
 
@@ -67,7 +68,7 @@
                     xs: 12,
                     sm: 6,
                     md: 3,
-                    lg: 2,
+                    lg: 3,
                 },
                 publicWeekend: {
                     type: 'checkbox',
@@ -114,7 +115,7 @@
                     xs: 12,
                     sm: 6,
                     md: 3,
-                    lg: 2,
+                    lg: 3,
                 },
                 publicWeekend2: {
                     type: 'checkbox',
@@ -204,7 +205,7 @@
                     xs: 12,
                     sm: 6,
                     md: 3,
-                    lg: 2,
+                    lg: 3,
                 },
                 _infoExtSignal: {
                     type: 'staticText',
@@ -240,7 +241,7 @@
                     xs: 12,
                     sm: 6,
                     md: 3,
-                    lg: 2,
+                    lg: 3,
                 },
             }
         },
@@ -300,7 +301,7 @@
                     xs: 12,
                     sm: 6,
                     md: 3,
-                    lg: 2,
+                    lg: 3,
                 },
                 endOfInterruption: {
                     type: 'timePicker',
@@ -316,7 +317,7 @@
                     xs: 12,
                     sm: 6,
                     md: 3,
-                    lg: 2,
+                    lg: 3,
                 },
             }
         },

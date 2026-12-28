@@ -7,6 +7,7 @@
             type: 'custom',
             url: 'custom/customComponents.js',
             name: 'ConfigCustomSprinklecontrolSet/Components/Header',
+            guiApi: 2,
             xs: 12,
         },
 

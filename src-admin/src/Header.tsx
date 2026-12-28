@@ -17,6 +17,7 @@ export default class Header extends ConfigGeneric<ConfigGenericProps, ConfigGene
                 sx={{
                     width: '100%',
                     backgroundColor: 'primary.main',
+                    color: 'primary.contrastText', // Sorgt für optimale Lesbarkeit (weiß/schwarz je nach Theme)
                     borderRadius: '4px',
                     padding: '10px 16px',
                     marginBottom: '8px',

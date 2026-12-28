@@ -48,7 +48,7 @@
     "Main settings": "Main settings",
     "Maximum parallel operation of the valves": "Maximum parallel operation of the valves",
     "Method of controlling soil moisture": "Method of controlling soil moisture",
-    "Minimum fill level of the cysts in %": "Minimum fill level of the cysts in %",
+    "Minimum fill level of the cistern in %": "Minimum fill level of the cistern in %",
     "Minimum pressure in the irrigation line in bar": "Minimum pressure in the irrigation line in bar",
     "Monday": "Monday",
     "Name": "name",
@@ -176,7 +176,7 @@
     "rain counter sensor": "Precipitation counter in mm",
     "start with a fixed start time": "start with a fixed start time",
     "weather forecast service": "weather forecast service",
-    "Must be greater than or equal to minimum fill level": "Must be greater than or equal to minimum fill level",
+    "Must be greater than minimum fill level": "Must be greater than minimum fill level",
     "Activation of additional watering under objects: sprinklecontrol. ... .control.addStartTimeSwitch": "Activation of additional watering under objects: sprinklecontrol. ... .control.addStartTimeSwitch",
     "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank.": "These sensors are only required for irrigation depending on the calculated evaporation values. If you don't use this procedure, you can leave these fields blank.",
     "%s sprinklers configured, %s active": "%s sprinklers configured, %s active",
@@ -187,5 +187,6 @@
     "Copy sprinkler": "Copy sprinkler",
     "Move up": "Move up",
     "Move down": "Move down",
-    "No sprinklers configured yet. Click on \"Add sprinkler\".": "No sprinklers configured yet. Click on \"Add sprinkler\"."
+    "No sprinklers configured yet. Click on \"Add sprinkler\".": "No sprinklers configured yet. Click on \"Add sprinkler\".",
+    "The name is used more than once": "The name is used more than once"
 }

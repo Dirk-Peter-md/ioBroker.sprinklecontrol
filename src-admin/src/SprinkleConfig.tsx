@@ -346,7 +346,16 @@ export default class SprinkleConfig extends ConfigGeneric<ConfigGenericProps, Sp
                 key={index}
                 hover
                 className="sprinkler-row"
-                sx={{ opacity: sprinkler.enabled ? 1 : 0.6 }}
+                sx={theme => ({
+                    opacity: sprinkler.enabled ? 1 : 0.6,
+                    '&:nth-of-type(odd)': {
+                        backgroundColor: theme.palette.action.hover,
+                    },
+                    // Stellt sicher, dass der Hover-Effekt auch bei eingefärbten Zeilen sichtbar bleibt
+                    '&:hover': {
+                        backgroundColor: `${theme.palette.action.selected} !important`,
+                    },
+                })}
             >
                 <TableCell sx={{ ...cellSx, textAlign: 'center', width: 40 }}>{index + 1}</TableCell>
                 <TableCell sx={{ ...cellSx, width: 60, textAlign: 'center' }}>

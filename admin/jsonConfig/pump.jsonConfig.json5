@@ -7,6 +7,7 @@
             type: 'custom',
             url: 'custom/customComponents.js',
             name: 'ConfigCustomSprinklecontrolSet/Components/Header',
+            guiApi: 2,
             xs: 12,
         },
         _headerValve: {
@@ -153,7 +154,7 @@
         },
         triggerMinCisternLevel: {
             type: 'number',
-            label: 'Minimum fill level of the cysts in %',
+            label: 'Minimum fill level of the cistern in %',
             unit: '%',
             min: 0,
             max: 100,
@@ -173,7 +174,7 @@
             max: 100,
             step: 5,
             validator: 'data.triggerOnCisternLevel > data.triggerMinCisternLevel',
-            validatorErrorText: 'Must be greater than or equal to minimum fill level',
+            validatorErrorText: 'Must be greater than minimum fill level',
             validatorNoSaveOnError: true,
             hidden: "data.pumpSelection !== 'cistern' && data.pumpSelection !== 'pumpAndCistern'",
             xs: 12,
