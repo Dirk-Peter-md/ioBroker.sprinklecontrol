@@ -1,4 +1,7 @@
 # Older changes
+## 1.0.7 (2026-05-24)
+* (Dirk-Peter-md) Added pressure monitoring.
+
 ## 1.0.6 (2026-05-10)
 * (Dirk-Peter-md) Cistern Control Optimized
 * (Dirk-Peter-md) Translation revised

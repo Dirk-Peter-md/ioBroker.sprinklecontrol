@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "sprinklecontrol",
-    "version": "1.0.11",
+    "version": "1.1.0",
     "titleLang": {
       "en": "Sprinkler Control",
       "de": "Sprinklersteuerung",
@@ -19,6 +19,19 @@
       "Dirk Peter <dirk.peter@freenet.de>"
     ],
     "news": {
+      "1.1.0": {
+        "en": "Bug: Boost pressure and insufficient pressure\nupdate devDependencies\nMigration of the Materialize admin configuration to jsonConfig (custom React components for the sprinkler table and the irrigation dialog)",
+        "de": "Bug: Ladedruck und zu niedriger Druck\ndevDependencies aktualisieren\nMigration der Materialize-Admin-Konfiguration zu JSONConfig (eigene React-Komponenten für Sprinklertisch und Bewässerungsdialog)",
+        "ru": "Ошибка: давление наддува и недостаточное давление\nобновить зависимости разработчиков\nПеренос конфигурации администратора Materialize в JSONConfig (настраиваемые компоненты React для таблицы спринклеров и диалогового окна орошения)",
+        "pt": "Bug: Pressão alta e pressão insuficiente\natualizar devDependencies\nMigração da configuração admin do Materialize para JSONConfig (componentes React personalizados para a mesa e o diálogo de irrigação)",
+        "nl": "Bug: verhoogde druk en onvoldoende druk\nDeV-afhankelijkheden bijwerken\nMigratie van de Materialize admin-configuratie naar JSONConfig (aangepaste React-componenten voor de sprinklertafel en de irrigatiedialoog)",
+        "fr": "Bug : surpression et pression insuffisante\nmettre à jour DevDependencies\nMigration de la configuration d'administration de Materialize vers JSONConfig (composants React personnalisés pour la table d'arrosage et la boîte de dialogue)",
+        "it": "Bug: aumento e pressione insufficiente\naggiorna DevDependences\nMigrazione della configurazione admin di Materialize a JSONConfig (componenti React personalizzati per la tabella sprinkler e la finestra)",
+        "es": "Error: Presión de aumento y presión insuficiente\nactualizar devDependencies\nMigración de la configuración administrativa de Materialize a JsonConfig (componentes de React personalizados para la mesa de rociadores y el cuadro de riego)",
+        "pl": "Błąd: zwiększenie ciśnienia i niewystarczające ciśnienie\nzaktualizuj DevDependencies\nMigracja konfiguracji administratora Materialize do JSONConfig (niestandardowe komponenty React dla stołu tryskaczy i okna dialogowego nawadniania)",
+        "uk": "Помилка: Підвищення тиску та недостатній тиск\nоновити DevЗалежності\nМіграція конфігурації адміністратора Materialize до JSONConfig (користувацькі компоненти React для таблиці спринклерів та діалогового вікна зрошення)",
+        "zh-cn": "错误：增压压力和压力不足\n更新开发依赖关系\n将 Materialize 管理配置迁移到 JsonConfig（喷水台和灌溉对话框的自定义 React 组件）"
+      },
       "1.0.11": {
         "en": "sendMessage => Cancel if the message is empty",
         "de": "sendMessage => Abbrechen, wenn die Nachricht leer ist",
@@ -96,19 +109,6 @@
         "pl": "Kontrola Cysterna zoptymalizowana\nTłumaczenie zmienione",
         "uk": "Оптимізований контроль цистерни\nПереклад",
         "zh-cn": "晶体控制优化\n翻译订正"
-      },
-      "1.0.5": {
-        "en": "Adapter benötigt jetzt node.js >= 22\nSecond start time added\nbug fixed in sprinklerState",
-        "de": "Adapter benötigt jetzt node.js >= 22\nZweite Startzeit hinzugefügt\nfehler behoben in SprinklerState",
-        "ru": "Адаптер benötigt jetzt node.js >= 22\nДобавлено второе время\nбаг фиксируется в SprinklerState",
-        "pt": "Adaptador benötigt jetzt node.js >= 22\nSegunda hora de início adicionada\nerro corrigido no aspersorState",
-        "nl": "Voor de toepassing van deze onderverdeling wordt verstaan onder:\nTweede starttijd toegevoegd\nbug vast in sprinklerState",
-        "fr": "Adaptateur benötigt jetzt node.js >= 22\nDeuxième heure de départ ajoutée\nbug corrigé dans l'état arroseur",
-        "it": "Adattatore Benötigt jetzt node.js >= 22\nTempo di partenza aggiunto\nbug fisso in sprinkler",
-        "es": "Adaptador benötigt jetzt node.js ⇩= 22\nSegundo tiempo de inicio añadido\nbug fijado en sprinklerState",
-        "pl": "Adapter benötigt jetzt node.js > = 22\nDodano drugi czas rozpoczęcia\nbłąd zainstalowany w zraszaczu Stan",
-        "uk": "Адаптер benötigt jetzt node.js >= 22\nДругий час запуску\nвиправлено помилку в sprinklerState",
-        "zh-cn": "Benötigt喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷气式喷雾器\n第二次开始时间添加\n在喷洒状态中修正错误"
       }
     },
     "desc": {

@@ -33,7 +33,7 @@ Wetterabhängige automatische Steuerung der Gartenbewässerung
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.1.0 (2026-12-30)
 * (Dirk-Peter-md) Bug: Boost pressure and insufficient pressure
 * (Dirk-Peter-md) update devDependencies
 * (Dirk-Peter-md) Migration of the Materialize admin configuration to jsonConfig (custom React components for the sprinkler table and the irrigation dialog)
@@ -52,9 +52,6 @@ Wetterabhängige automatische Steuerung der Gartenbewässerung
  * (Dirk-Peter-md) Fixed error in "Command without response"
  * (Dirk-Peter-md) Water Pressure Control Revised
  * (Dirk-Peter-md) ioBroker-Bot [E6004], [W1127], [W1133], [W1134], [S6022] completed
-
-### 1.0.7 (2026-05-24)
-* (Dirk-Peter-md) Added pressure monitoring.
 
 ### Older versions
 [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
