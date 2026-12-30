@@ -13,8 +13,8 @@
     "devDependencies": {
         "@emotion/react": "^11.14.0",
         "@emotion/styled": "^11.14.1",
-        "@iobroker/gui-components": "^10.8.4",
-        "@iobroker/json-config": "^10.1.28",
+        "@iobroker/gui-components": "^10.8.6",
+        "@iobroker/json-config": "^10.1.29",
         "@module-federation/runtime": "^2.9.7",
         "@module-federation/vite": "^1.26.3",
         "@mui/icons-material": "^9.6.0",
