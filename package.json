@@ -43,7 +43,7 @@
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.6",
     "@tsconfig/node22": "^22.0.8",
-    "@types/node": "^22.20.7"
+    "@types/node": "^22.20.8"
   },
   "main": "main.js",
   "files": [
